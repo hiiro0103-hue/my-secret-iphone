@@ -218,3 +218,11 @@ body {
   border-radius: 10px;
   background: #222;
 }
+
+.lock-screen {
+  background-image: url("./wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
