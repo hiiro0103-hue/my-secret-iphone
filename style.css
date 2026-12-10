@@ -224,3 +224,21 @@ body {
   text-align: center;
   padding-top: 130px;
 }
+
+
+.lock-date {
+  color: white;
+  font-size: 19px;
+  font-weight: 500;
+  text-shadow: 0 1px 5px #0006;
+  margin-bottom: 5px;
+}
+
+.lock-time {
+  color: white;
+  font-size: 86px;
+  font-weight: 300;
+  letter-spacing: -4px;
+  text-shadow: 0 2px 8px #0005;
+  margin: 0 0 10px;
+}
