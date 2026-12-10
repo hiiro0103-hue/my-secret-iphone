@@ -219,10 +219,7 @@ body {
   background: #222;
 }
 
-.lock-screen {
-  background-image: url("./IMG_4080.jpeg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+ .lock-screen {
+  background: url("./IMG_4080.jpeg") center center / cover no-repeat !important;
   color: white;
 }
