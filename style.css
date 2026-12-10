@@ -1,132 +1,25 @@
-
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #171923;
-  color: white;
-  font-family: -apple-system, sans-serif;
-}
-
-.phone {
-  width: 100%;
-  max-width: 430px;
-  height: 100dvh;
-  margin: auto;
-  position: relative;
-  overflow: hidden;
-  background: #30394b;
-}
-
-.screen {
-  display: none;
-  position: absolute;
-  inset: 0;
-}
-
-.screen.active {
-  display: block;
-}
-
-.lock-screen {
-  background: linear-gradient(
-    160deg,
-    #8795a9,
-    #39475e,
-    #151a29
-  );
+  background: #f8f3f6;
+  color: #333;
+  font-family: sans-serif;
+  padding: 30px 20px;
   text-align: center;
-  padding-top: 130px;
 }
 
-.lock-time {
-  font-size: 90px;
-  font-weight: 200;
+h1 {
+  color: #c47c9c;
+  font-size: 32px;
+  margin: 30px 0;
 }
 
-.lock-date {
-  font-size: 18px;
-}
-
-.swipe-hint {
-  position: absolute;
-  bottom: 100px;
-  left: 0;
-  right: 0;
-  font-size: 13px;
-}
-
-.pass-screen {
-  background: #17181e;
-  text-align: center;
-  padding-top: 100px;
-}
-
-.keypad {
-  display: grid;
-  grid-template-columns: repeat(3, 70px);
-  justify-content: center;
-  gap: 15px;
-  margin-top: 35px;
-}
-
-.keypad button {
-  height: 70px;
-  border: 0;
-  border-radius: 50%;
-  background: #373941;
-  color: white;
-  font-size: 25px;
-}
-
-.home-screen {
-  background: linear-gradient(
-    150deg,
-    #718095,
-    #303b50,
-    #171e30
-  );
-  padding: 65px 20px;
-}
-
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px 15px;
-}
-
-.app {
-  text-align: center;
-  border: 0;
-  background: transparent;
-  color: white;
-  font-size: 12px;
-}
-
-.app-icon {
-  display: block;
-  font-size: 36px;
-  margin-bottom: 8px;
-}
-
-.app-screen {
-  background: #f5f5f7;
-  color: #222;
-  padding: 60px 20px;
-}
-
-.app-screen button {
-  cursor: pointer;
-}
-
-.home-indicator {
-  position: absolute;
-  bottom: 8px;
-  left: 35%;
-  width: 30%;
-  height: 5px;
-  background: white;
-  border-radius: 10px;
+p {
+  font-size: 17px;
+  margin: 20px 0;
+  line-height: 1.8;
 }
