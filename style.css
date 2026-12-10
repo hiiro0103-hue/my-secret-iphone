@@ -193,10 +193,6 @@ body {
   font-weight: 400;
 }
 
-.lock-time {
-  font-weight: 300;
-}
-
 .app-screen {
   background: #fff;
 }
@@ -223,15 +219,6 @@ body {
   position: relative;
   text-align: center;
   padding-top: 130px;
-}
-
-
-.lock-date {
-  color: white;
-  font-size: 19px;
-  font-weight: 500;
-  text-shadow: 0 1px 5px #0006;
-  margin-bottom: 5px;
 }
 
 .lock-time {
