@@ -193,11 +193,6 @@ body {
   font-weight: 400;
 }
 
-.lock-screen {
-  background: linear-gradient(160deg, #9bbce4, #dce8f5, #789bc9);
-  color: white;
-}
-
 .lock-time {
   font-weight: 300;
 }
