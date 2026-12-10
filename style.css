@@ -140,3 +140,81 @@ body {
   font-size: 10px;
   color: #aaa;
 }
+
+/* Standard iPhone Style */
+
+.phone {
+  background: #fff;
+  border: 7px solid #222;
+  border-radius: 45px;
+  overflow: hidden;
+}
+
+.phone::before {
+  content: "";
+  position: absolute;
+  z-index: 10;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 105px;
+  height: 27px;
+  border-radius: 20px;
+  background: #111;
+}
+
+.home-screen {
+  background:
+    linear-gradient(145deg, #a8c9ed, #dce8f5 48%, #8daed8);
+  padding-top: 75px;
+}
+
+.home-screen h2 {
+  color: #fff;
+  font-size: 22px;
+  text-shadow: 0 1px 3px #5555;
+}
+
+.app-grid {
+  gap: 28px 15px;
+}
+
+.app {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  font-size: 38px;
+}
+
+.app span {
+  color: white;
+  text-shadow: 0 1px 3px #5558;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.lock-screen {
+  background: linear-gradient(160deg, #9bbce4, #dce8f5, #789bc9);
+  color: white;
+}
+
+.lock-time {
+  font-weight: 300;
+}
+
+.app-screen {
+  background: #fff;
+}
+
+.home-screen::after,
+.app-screen::after {
+  content: "";
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 115px;
+  height: 5px;
+  border-radius: 10px;
+  background: #222;
+}
