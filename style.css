@@ -214,12 +214,13 @@ body {
   background: #222;
 }
 
+ 
 .lock-screen {
-  background-color: #222;
-  background-image: url("./IMG_4080.jpeg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background:
+    linear-gradient(rgba(0,0,0,0.12), rgba(0,0,0,0.12)),
+    url("./IMG_4080.jpeg") center center / cover no-repeat;
   color: white;
   position: relative;
+  text-align: center;
+  padding-top: 130px;
 }
