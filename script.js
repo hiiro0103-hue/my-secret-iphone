@@ -1,17 +1,26 @@
 
-// 時計
+// 時計と日付
 function updateClock() {
   const now = new Date();
-  const time = now.toLocaleTimeString("ja-JP", {
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false
-  });
-  document.getElementById("lock-time").textContent = time;
+
+  document.getElementById("lock-time").textContent =
+    now.toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false
+    });
+
+  document.getElementById("lock-date").textContent =
+    now.toLocaleDateString("ja-JP", {
+      month: "long",
+      day: "numeric",
+      weekday: "long"
+    });
 }
 
 updateClock();
 setInterval(updateClock, 1000);
+
 
 // 画面切り替え
 function showScreen(id) {
