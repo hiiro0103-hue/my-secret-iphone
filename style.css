@@ -1,25 +1,142 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 body {
-  background: #f8f3f6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9e2e7;
+  font-family: Arial, sans-serif;
   color: #333;
-  font-family: sans-serif;
-  padding: 30px 20px;
+}
+
+.phone {
+  width: min(100%, 390px);
+  height: min(820px, 95vh);
+  min-height: 600px;
+  position: relative;
+  overflow: hidden;
+  border: 8px solid #29252b;
+  border-radius: 42px;
+  background: #f8f3f6;
+  box-shadow: 0 10px 35px #0002;
+}
+
+.screen {
+  display: none;
+  width: 100%;
+  height: 100%;
+  padding: 35px 22px;
+}
+
+.screen.active {
+  display: block;
+}
+
+.lock-screen {
+  background: linear-gradient(160deg, #d9c6d5, #f5eaf0);
   text-align: center;
+  padding-top: 130px;
 }
 
-h1 {
-  color: #c47c9c;
-  font-size: 32px;
-  margin: 30px 0;
+.lock-time {
+  font-size: 76px;
+  font-weight: 300;
+  margin: 25px 0 10px;
 }
 
-p {
-  font-size: 17px;
-  margin: 20px 0;
+.lock-screen button {
+  margin-top: 180px;
+  border: 0;
+  background: transparent;
+  color: #555;
+  font-size: 15px;
+}
+
+.pass-screen {
+  text-align: center;
+  padding-top: 100px;
+  background: #f8f3f6;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 65px);
+  justify-content: center;
+  gap: 15px;
+  margin-top: 45px;
+}
+
+.keypad button {
+  width: 65px;
+  height: 65px;
+  border: 0;
+  border-radius: 50%;
+  background: #eadde6;
+  font-size: 23px;
+}
+
+.home-screen {
+  background: linear-gradient(160deg, #f5e8ef, #e9dce8);
+  padding-top: 65px;
+}
+
+.home-screen h2 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 15px;
+}
+
+.app {
+  border: 0;
+  background: transparent;
+  font-size: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.app span {
+  font-size: 12px;
+}
+
+.app-screen {
+  background: #faf7f9;
+  padding-top: 45px;
+}
+
+#back-home {
+  border: 0;
+  background: #eadde6;
+  padding: 10px 15px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+#app-title {
+  margin-bottom: 25px;
+}
+
+#app-content {
   line-height: 1.8;
+}
+
+.app-screen > p {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 10px;
+  color: #aaa;
 }
