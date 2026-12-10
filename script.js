@@ -1,4 +1,3 @@
-
 // 現在時刻を表示する
 function updateClock() {
   const now = new Date();
