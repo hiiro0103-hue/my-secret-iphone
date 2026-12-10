@@ -1,41 +1,63 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MY SECRET PHONE</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>MY SECRET PHONE</h1>
-    <p>YOUR PRIVATE FAN SPACE ♡</p>
-  </header>
+<main class="phone">
 
-  <main>
-    <section>
-      <h2>WELCOME ♡</h2>
-      <p>ここは大好きなアーティストを応援する特別な場所。</p>
-      <p>Welcome to my secret world.</p>
-    </section>
+  <section id="lock" class="screen lock-screen active">
+    <p>FICTIONAL PHONE</p>
+    <div id="lock-time" class="lock-time">12:00</div>
+    <p>Thursday, December 10</p>
+    <button id="open-phone">上にスワイプして開く ↑</button>
+  </section>
 
-    <section>
-      <h2>ABOUT</h2>
-      <p>このサイトでお気に入りの情報をチェックしよう！</p>
-    </section>
+  <section id="passcode" class="screen pass-screen">
+    <h2>パスコードを入力</h2>
+    <div class="keypad">
+      <button data-digit="1">1</button>
+      <button data-digit="2">2</button>
+      <button data-digit="3">3</button>
+      <button data-digit="4">4</button>
+      <button data-digit="5">5</button>
+      <button data-digit="6">6</button>
+      <button data-digit="7">7</button>
+      <button data-digit="8">8</button>
+      <button data-digit="9">9</button>
+      <span></span>
+      <button data-digit="0">0</button>
+    </div>
+  </section>
 
-    <section>
-      <h2>CONTENTS</h2>
-      <p>♡ PROFILE</p>
-      <p>♡ GALLERY</p>
-      <p>♡ NEWS</p>
-    </section>
-  </main>
+  <section id="home" class="screen home-screen">
+    <h2>My iPhone ♡</h2>
+    <div class="app-grid">
+      <button class="app" data-app="メモ">📝<span>メモ</span></button>
+      <button class="app" data-app="KakaoTalk">💬<span>KakaoTalk</span></button>
+      <button class="app" data-app="写真">📷<span>写真</span></button>
+      <button class="app" data-app="検索履歴">🔍<span>検索履歴</span></button>
+      <button class="app" data-app="音楽">🎵<span>音楽</span></button>
+      <button class="app" data-app="カレンダー">📅<span>カレンダー</span></button>
+    </div>
+  </section>
 
-  <footer>
-    <p>MY SECRET PHONE ♡</p>
-  </footer>
+  <section id="app-view" class="screen app-screen">
+    <button id="back-home">← ホームに戻る</button>
+    <h2 id="app-title"></h2>
+    <div id="app-content">
+      ここは架空のアプリです。
+    </div>
+    <p>FICTIONAL FAN EXPERIENCE</p>
+  </section>
 
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
